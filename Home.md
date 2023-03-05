@@ -8,7 +8,10 @@ Content
 * Security
 * DeepSleep
 
-Here is my PCB for demonstration purpose only. You setup might look different depending if you want buttons or OneWire Sensors
+Here is my PCB for demonstration purpose only. Your setup might look different depending if you want buttons or OneWire Sensors.
+Minimum needed ist:
+* The 12V Voltage regulator
+* At least one MOSFET or relais for the pump
 
 ![PCB](https://github.com/RalfJL/Irrigation/blob/main/Pictures/Universalplatine%201.1.PNG)
 
