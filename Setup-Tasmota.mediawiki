@@ -10,7 +10,9 @@ The default would be that 1 Channel has serveral sliders for iluminance, warm-co
 Because we want to missuse the sliders for our own purpose, we want each slider to be connected to a separate channel.
 
 == Configure the module ==
-[[Datei:Pictures/Configure Module2.png|mini]]
+[[https://github.com/RalfJL/Irrigation/blob/main/Pictures/Configure_Module2.png|Configure Module]]
+
+
 Use "<code>Configuration->Configure Module</code>"
 
 # '''Set "Relay 1" to the PIN that controls your first pump.'''  <br>In this example PIN 25 is used with a MOSFET to switch on PUMP 1
@@ -22,7 +24,9 @@ Use "<code>Configuration->Configure Module</code>"
 # '''If you have an ultrasonic distance sensor (SR04) set "SR04 Tri" and "SR04 Ech" to the occording PIN's'''  <br>In this example the SR04 is connected to PIN 32 and Pin 33. This is recommended because it can prevent pump damage.
 # '''If you want to meassure the voltage of you battery you will have to use a voltage divider consiting of 2 resistors. Use this PIN to meassure the resulting voltage'''  <br>In this case the system is connected to a 12V battery. So you need e.g. a 3.3k and a 1.1k resistor to bring down the 12V to 3V that the ESP32 can handle
 After you have clicked save, your screen should look like this:
-[[Datei:Irrigation1.png|zentriert|mini]]
+
+[[https://github.com/RalfJL/Irrigation/blob/main/Pictures/Irrigation1.png|View]]
+
 You should now have 5 Buttons.
 
 * Button 1 and 2 will start the pump
@@ -54,7 +58,8 @@ This defines which Flora Sensor is used for Pump 1 and which sensor is for Pump 
 Please add only the last 3 Bytes of the MAC Address of the Flora Sensor to "FloraXXXXXX".
 
 You can find the MAC address of a Flora sensor in the Webinterface:
-[[Datei:Flora892404.png|zentriert|mini|Flora Sensor MAC: 80EACA892404]]
+
+[[https://github.com/RalfJL/Irrigation/blob/main/Pictures/Flora892404.png|Flora Sensor MAC: 80EACA892404]]
 
 === Change the Text for the Webinterface ===
 You can change the text of the Webinterface messages by editng the message variables in the script
