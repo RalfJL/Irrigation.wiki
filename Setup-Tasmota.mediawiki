@@ -1,0 +1,69 @@
+==Use several sliders==
+MultiPWM -> give each PWM it's own greyscale slider
+
+Needs to be set only once in "<code>Consoles -> Console</code>"
+ SetOption68 on
+This gives every PWM channel it's own greyscale slider. 
+
+The default would be that 1 Channel has serveral sliders for iluminance, warm-cold light and color.
+
+Because we want to missuse the sliders for our own purpose, we want each slider to be connected to a separate channel.
+
+== Configure the module ==
+[[Datei:Pictures/Configure Module2.png|mini]]
+Use "<code>Configuration->Configure Module</code>"
+
+# '''Set "Relay 1" to the PIN that controls your first pump.'''  <br>In this example PIN 25 is used with a MOSFET to switch on PUMP 1
+# '''Set "Relay 2" to the PIN that controls your second pump.'''  <br>In this example PIN 26 is used with a MOSFET for the second pump  If you have only one pump you can skip this step, but you will have to change the Berry code and the numbering of the PWM PIN's.
+# '''Set any free PIN's to be "PWM 3" and "PWM 4"'''  <br>These PIN's are not really used.  They are only there to have sliders to control the pump duration of pump 1 and pump 2.  Make sure that these PIN's are not connected to anything.    In this example PIN's 3 and 4 are not connected.   If you strip the Berry code you can run with one pump only.
+# '''Set any free PIN to be "PWM 5"'''  <br>This PIN is used to set the threshold for maximum moisture reported by MI Flora sensors. Pumps will only start if the moisture is lower than this threshhold.  This is mandatory.
+# '''If you have buttons to start the pump manually, set these PIN's to be "Button 1" and "Button 2"'''  <br>If your Button is normally "high" and goes low when pressed, use "Button_i" instead of "Button"  This is ''<u>optional</u>''.
+# '''If you have DS18 "one Wire" temperature sensors use "DS18x20" for the PIN the OneWire data line is connected to'''   <br>In this example we have only one DS18 on PIN 5  This is ''<u>optional</u>''.
+# '''If you have an ultrasonic distance sensor (SR04) set "SR04 Tri" and "SR04 Ech" to the occording PIN's'''  <br>In this example the SR04 is connected to PIN 32 and Pin 33. This is recommended because it can prevent pump damage.
+# '''If you want to meassure the voltage of you battery you will have to use a voltage divider consiting of 2 resistors. Use this PIN to meassure the resulting voltage'''  <br>In this case the system is connected to a 12V battery. So you need e.g. a 3.3k and a 1.1k resistor to bring down the 12V to 3V that the ESP32 can handle
+After you have clicked save, your screen should look like this:
+[[Datei:Irrigation1.png|zentriert|mini]]
+You should now have 5 Buttons.
+
+* Button 1 and 2 will start the pump
+* Button 3-5 are irrelevant and will do nothing. The sliders are important
+
+== Name the buttons ==
+Go to "Consoles->Console"
+
+<code>WebButton1 Pump 1</code>
+
+<code>WebButton2 Pump 2</code>
+
+<code>WebButton3 Sec1</code>
+
+<code>WebButton4 Sec2</code>
+
+<code>WebButton5 Moisture</code>
+
+This needs to be done only once.
+
+== Change Script ==
+Before you upload the scripts make the following changes to the script <code>irrigation.be</code>:
+
+=== Change the Flora Sensors: ===
+ var flora_pump1 = "Flora892404"
+ var flora_pump2 = "Flora892AF8"
+This defines which Flora Sensor is used for Pump 1 and which sensor is for Pump 2
+
+Please add only the last 3 Bytes of the MAC Address of the Flora Sensor to "FloraXXXXXX".
+
+You can find the MAC address of a Flora sensor in the Webinterface:
+[[Datei:Flora892404.png|zentriert|mini|Flora Sensor MAC: 80EACA892404]]
+
+=== Change the Text for the Webinterface ===
+You can change the text of the Webinterface messages by editng the message variables in the script
+
+== Set Water Container empty ==
+If you use the SR04 ultrasonic distance sensor in your water container measure the distance from the SR04 to the buttom of the container (minus some safty margin)
+
+Change the value in "Consoles->Console"
+
+<code>mem1 64</code>
+
+mem1 holds the distance where the water container is empty. If distance is larger that that value the pumps will not start to prevent damage to the pumps.
