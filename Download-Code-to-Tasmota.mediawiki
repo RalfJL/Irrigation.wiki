@@ -1,0 +1,7 @@
+==Upload the Berry Scripts==
+Upload the two Berry script by going to "Consoles->Manage File Systems"
+
+Use the "choose file" and upload button to upload
+
+*autoexec.be<br>This script only loads the second script on bootup
+*irrigation.be<br>This script adds lines to the webinterface and sets triggers for Flora and change of pump duration
