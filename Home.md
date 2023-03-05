@@ -9,7 +9,8 @@ Content
 * DeepSleep
 
 Here is my PCB for demonstration purpose only. Your setup might look different depending if you want buttons or OneWire Sensors.
-Minimum needed ist:
+
+**Minimum needed**:
 * The 12V Voltage regulator
 * At least one MOSFET or relais for the pump
 
