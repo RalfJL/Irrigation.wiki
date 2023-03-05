@@ -6,7 +6,7 @@ Content
 * [Setup Tasmota](https://github.com/RalfJL/Irrigation/wiki/Setup-Tasmota)
 * [Download Code](https://github.com/RalfJL/Irrigation/wiki/Download-Code-to-Tasmota)
 * [Security](https://github.com/RalfJL/Irrigation/wiki/Security)
-* DeepSleep
+* [DeepSleep](https://github.com/RalfJL/Irrigation/wiki/DeepSleep)
 
 
 
