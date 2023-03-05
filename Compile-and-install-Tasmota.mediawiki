@@ -11,3 +11,5 @@ Add the following lines to your file '''user_config_override.h'''
  #define USE_SR04                            // Add support for HC-SR04 ultrasonic devices (+1k code)<br>
      #define SR04_MAX_SENSOR_DISTANCE  500   // Set sensor max detection distance    <br>
  #endif 
+
+If compilation fails because NewPing is missing, add NewPing with PlatformIO means.
