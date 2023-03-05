@@ -1,0 +1,7 @@
+=== Set WebUI Password ===
+Please set a WebUI Password to prevent others from accessing your irrigation system
+
+=== MQTT Server ===
+You can set a MQTT server where Tasmota will send all information to and accept commands from. 
+
+You also should have a SSL enabled MQTT Server protected by Username and Password to prevent bad people from messing arround with your irrigation system
