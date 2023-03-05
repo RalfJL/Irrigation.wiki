@@ -22,6 +22,6 @@ You want the first irrigation to happen at 4:00 in the morning.
 * This means Tasmota can sleep for 7 minutes only dropping the power consumption to only 0.7 AH
 * And it means that you can change any Tasmota setting only for 8 Minutes every 15 Minutes.
 
-Please decide yourselfe if this is what aou want.
+Please decide yourselfe if this is what you want.
 
-So, I think, it is better to buy a bigger battery and a bigger solar panel to overcome even times where the sun is not shining bright.
+I decided to buy a bigger battery and a bigger solar panel to overcome even times where the sun is not shining bright.
