@@ -5,3 +5,7 @@ Use the "choose file" and upload button to upload
 
 *autoexec.be<br>This script only loads the second script on bootup
 *irrigation.be<br>This script adds lines to the webinterface and sets triggers for Flora and change of pump duration
+
+After a Tasmota reboot your screen should look like this:
+
+[[https://github.com/RalfJL/Irrigation/blob/main/Pictures/TamsotaIrrgiationResult.png|Result]]
