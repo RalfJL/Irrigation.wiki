@@ -9,5 +9,10 @@ It only shows the main components.
 * waterproof housing 
 * electrical parts, like resistors, voltage regulators, MOSFET's, ...
 
-My PCB Board looks like this and should give you an idea of how it can be. But it really depends on your setup. 
+Here is my PCB for demonstration purpose only. Your setup might look different depending if you want buttons or OneWire Sensors.
 
+**Minimum needed**:
+* The 12V Voltage regulator
+* At least one MOSFET or relais for the pump
+
+![PCB](https://github.com/RalfJL/Irrigation/blob/main/Pictures/Universalplatine%201.1.PNG)
